@@ -1,5 +1,6 @@
-# Livelihoods Monitoring EDA for Donor / UN Reporting
-### Rohingya camps and host community, Cox's Bazar, Bangladesh
+# Livelihoods Monitoring (EDA) | Donor Reporting
+## Rohingya Camps and Host Community, 
+### Cox's Bazar, Bangladesh
 
 ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![data](https://img.shields.io/badge/data-synthetic-orange)
 
