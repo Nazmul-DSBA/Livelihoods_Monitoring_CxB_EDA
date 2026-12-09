@@ -1,0 +1,23 @@
+location_id,location_name,population_type,upazila,centroid_lat,centroid_lon,registered_bnf_hh,target_sample_hh,access_level
+CMP-01,Camp 1E,Rohingya Camp,Ukhia,21.215,92.145,1250,100,Easy
+CMP-02,Camp 1W,Rohingya Camp,Ukhia,21.218,92.138,980,78,Easy
+CMP-03,Camp 2E,Rohingya Camp,Ukhia,21.205,92.148,1100,88,Moderate
+CMP-04,Camp 4,Rohingya Camp,Ukhia,21.193,92.16,1500,120,Easy
+CMP-05,Camp 6,Rohingya Camp,Ukhia,21.185,92.152,870,70,Moderate
+CMP-06,Camp 8W,Rohingya Camp,Ukhia,21.18,92.17,1700,136,Easy
+CMP-07,Camp 12,Rohingya Camp,Ukhia,21.165,92.16,1050,84,Moderate
+CMP-08,Camp 15,Rohingya Camp,Ukhia,21.15,92.155,1400,112,Moderate
+CMP-09,Camp 17,Rohingya Camp,Ukhia,21.14,92.145,800,64,Difficult
+CMP-10,Camp 20 Ext,Rohingya Camp,Ukhia,21.125,92.165,600,48,Difficult
+CMP-11,Camp 24 (Leda),Rohingya Camp,Teknaf,20.965,92.245,1300,104,Difficult
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,Teknaf,20.93,92.265,1600,128,Difficult
+HST-01,Palongkhali,Host Community,Ukhia,21.2,92.11,900,72,Easy
+HST-02,Rajapalong,Host Community,Ukhia,21.15,92.135,700,56,Easy
+HST-03,Haldiapalong,Host Community,Ukhia,21.165,92.18,650,52,Moderate
+HST-04,Jaliapalong,Host Community,Ukhia,21.13,92.1,500,40,Difficult
+HST-05,Ratnapalong,Host Community,Ukhia,21.17,92.09,600,48,Moderate
+HST-06,Whykong,Host Community,Teknaf,20.96,92.24,750,60,Moderate
+HST-07,Nhilla,Host Community,Teknaf,20.935,92.285,550,44,Moderate
+HST-08,Baharchhara,Host Community,Teknaf,20.88,92.29,480,38,Difficult
+HST-09,Teknaf Sadar,Host Community,Teknaf,20.86,92.3,850,68,Easy
+HST-10,Sabrang,Host Community,Teknaf,20.79,92.32,420,34,Difficult

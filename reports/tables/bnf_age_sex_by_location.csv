@@ -1,0 +1,169 @@
+location_id,location_name,population_type,individuals,sex,age_group
+CMP-01,Camp 1E,Rohingya Camp,31.0,Female,0-4
+CMP-01,Camp 1E,Rohingya Camp,33.0,Male,0-4
+CMP-01,Camp 1E,Rohingya Camp,92.0,Female,5-17
+CMP-01,Camp 1E,Rohingya Camp,86.0,Male,5-17
+CMP-01,Camp 1E,Rohingya Camp,138.0,Female,18-59
+CMP-01,Camp 1E,Rohingya Camp,107.0,Male,18-59
+CMP-01,Camp 1E,Rohingya Camp,12.0,Female,60+
+CMP-01,Camp 1E,Rohingya Camp,20.0,Male,60+
+CMP-02,Camp 1W,Rohingya Camp,34.0,Female,0-4
+CMP-02,Camp 1W,Rohingya Camp,32.0,Male,0-4
+CMP-02,Camp 1W,Rohingya Camp,76.0,Female,5-17
+CMP-02,Camp 1W,Rohingya Camp,81.0,Male,5-17
+CMP-02,Camp 1W,Rohingya Camp,111.0,Female,18-59
+CMP-02,Camp 1W,Rohingya Camp,83.0,Male,18-59
+CMP-02,Camp 1W,Rohingya Camp,12.0,Female,60+
+CMP-02,Camp 1W,Rohingya Camp,8.0,Male,60+
+CMP-03,Camp 2E,Rohingya Camp,16.0,Female,0-4
+CMP-03,Camp 2E,Rohingya Camp,16.0,Male,0-4
+CMP-03,Camp 2E,Rohingya Camp,76.0,Female,5-17
+CMP-03,Camp 2E,Rohingya Camp,61.0,Male,5-17
+CMP-03,Camp 2E,Rohingya Camp,96.0,Female,18-59
+CMP-03,Camp 2E,Rohingya Camp,69.0,Male,18-59
+CMP-03,Camp 2E,Rohingya Camp,9.0,Female,60+
+CMP-03,Camp 2E,Rohingya Camp,6.0,Male,60+
+CMP-04,Camp 4,Rohingya Camp,53.0,Female,0-4
+CMP-04,Camp 4,Rohingya Camp,53.0,Male,0-4
+CMP-04,Camp 4,Rohingya Camp,129.0,Female,5-17
+CMP-04,Camp 4,Rohingya Camp,153.0,Male,5-17
+CMP-04,Camp 4,Rohingya Camp,210.0,Female,18-59
+CMP-04,Camp 4,Rohingya Camp,157.0,Male,18-59
+CMP-04,Camp 4,Rohingya Camp,23.0,Female,60+
+CMP-04,Camp 4,Rohingya Camp,11.0,Male,60+
+CMP-05,Camp 6,Rohingya Camp,13.0,Female,0-4
+CMP-05,Camp 6,Rohingya Camp,22.0,Male,0-4
+CMP-05,Camp 6,Rohingya Camp,41.0,Female,5-17
+CMP-05,Camp 6,Rohingya Camp,51.0,Male,5-17
+CMP-05,Camp 6,Rohingya Camp,57.0,Female,18-59
+CMP-05,Camp 6,Rohingya Camp,50.0,Male,18-59
+CMP-05,Camp 6,Rohingya Camp,10.0,Female,60+
+CMP-05,Camp 6,Rohingya Camp,3.0,Male,60+
+CMP-06,Camp 8W,Rohingya Camp,68.0,Female,0-4
+CMP-06,Camp 8W,Rohingya Camp,75.0,Male,0-4
+CMP-06,Camp 8W,Rohingya Camp,155.0,Female,5-17
+CMP-06,Camp 8W,Rohingya Camp,159.0,Male,5-17
+CMP-06,Camp 8W,Rohingya Camp,227.0,Female,18-59
+CMP-06,Camp 8W,Rohingya Camp,192.0,Male,18-59
+CMP-06,Camp 8W,Rohingya Camp,28.0,Female,60+
+CMP-06,Camp 8W,Rohingya Camp,17.0,Male,60+
+CMP-07,Camp 12,Rohingya Camp,23.0,Female,0-4
+CMP-07,Camp 12,Rohingya Camp,34.0,Male,0-4
+CMP-07,Camp 12,Rohingya Camp,65.0,Female,5-17
+CMP-07,Camp 12,Rohingya Camp,77.0,Male,5-17
+CMP-07,Camp 12,Rohingya Camp,123.0,Female,18-59
+CMP-07,Camp 12,Rohingya Camp,89.0,Male,18-59
+CMP-07,Camp 12,Rohingya Camp,13.0,Female,60+
+CMP-07,Camp 12,Rohingya Camp,9.0,Male,60+
+CMP-08,Camp 15,Rohingya Camp,28.0,Female,0-4
+CMP-08,Camp 15,Rohingya Camp,29.0,Male,0-4
+CMP-08,Camp 15,Rohingya Camp,65.0,Female,5-17
+CMP-08,Camp 15,Rohingya Camp,66.0,Male,5-17
+CMP-08,Camp 15,Rohingya Camp,98.0,Female,18-59
+CMP-08,Camp 15,Rohingya Camp,75.0,Male,18-59
+CMP-08,Camp 15,Rohingya Camp,6.0,Female,60+
+CMP-08,Camp 15,Rohingya Camp,11.0,Male,60+
+CMP-10,Camp 20 Ext,Rohingya Camp,5.0,Female,0-4
+CMP-10,Camp 20 Ext,Rohingya Camp,6.0,Male,0-4
+CMP-10,Camp 20 Ext,Rohingya Camp,10.0,Female,5-17
+CMP-10,Camp 20 Ext,Rohingya Camp,16.0,Male,5-17
+CMP-10,Camp 20 Ext,Rohingya Camp,27.0,Female,18-59
+CMP-10,Camp 20 Ext,Rohingya Camp,22.0,Male,18-59
+CMP-10,Camp 20 Ext,Rohingya Camp,1.0,Female,60+
+CMP-10,Camp 20 Ext,Rohingya Camp,2.0,Male,60+
+CMP-11,Camp 24 (Leda),Rohingya Camp,9.0,Female,0-4
+CMP-11,Camp 24 (Leda),Rohingya Camp,4.0,Male,0-4
+CMP-11,Camp 24 (Leda),Rohingya Camp,19.0,Female,5-17
+CMP-11,Camp 24 (Leda),Rohingya Camp,19.0,Male,5-17
+CMP-11,Camp 24 (Leda),Rohingya Camp,31.0,Female,18-59
+CMP-11,Camp 24 (Leda),Rohingya Camp,24.0,Male,18-59
+CMP-11,Camp 24 (Leda),Rohingya Camp,10.0,Female,60+
+CMP-11,Camp 24 (Leda),Rohingya Camp,1.0,Male,60+
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,29.0,Female,0-4
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,34.0,Male,0-4
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,54.0,Female,5-17
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,45.0,Male,5-17
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,70.0,Female,18-59
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,80.0,Male,18-59
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,6.0,Female,60+
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,13.0,Male,60+
+HST-01,Palongkhali,Host Community,27.0,Female,0-4
+HST-01,Palongkhali,Host Community,28.0,Male,0-4
+HST-01,Palongkhali,Host Community,72.0,Female,5-17
+HST-01,Palongkhali,Host Community,81.0,Male,5-17
+HST-01,Palongkhali,Host Community,139.0,Female,18-59
+HST-01,Palongkhali,Host Community,92.0,Male,18-59
+HST-01,Palongkhali,Host Community,14.0,Female,60+
+HST-01,Palongkhali,Host Community,7.0,Male,60+
+HST-02,Rajapalong,Host Community,14.0,Female,0-4
+HST-02,Rajapalong,Host Community,22.0,Male,0-4
+HST-02,Rajapalong,Host Community,41.0,Female,5-17
+HST-02,Rajapalong,Host Community,42.0,Male,5-17
+HST-02,Rajapalong,Host Community,79.0,Female,18-59
+HST-02,Rajapalong,Host Community,50.0,Male,18-59
+HST-02,Rajapalong,Host Community,7.0,Female,60+
+HST-02,Rajapalong,Host Community,8.0,Male,60+
+HST-03,Haldiapalong,Host Community,13.0,Female,0-4
+HST-03,Haldiapalong,Host Community,15.0,Male,0-4
+HST-03,Haldiapalong,Host Community,45.0,Female,5-17
+HST-03,Haldiapalong,Host Community,39.0,Male,5-17
+HST-03,Haldiapalong,Host Community,68.0,Female,18-59
+HST-03,Haldiapalong,Host Community,40.0,Male,18-59
+HST-03,Haldiapalong,Host Community,5.0,Female,60+
+HST-03,Haldiapalong,Host Community,5.0,Male,60+
+HST-04,Jaliapalong,Host Community,1.0,Female,0-4
+HST-04,Jaliapalong,Host Community,2.0,Male,0-4
+HST-04,Jaliapalong,Host Community,4.0,Female,5-17
+HST-04,Jaliapalong,Host Community,8.0,Male,5-17
+HST-04,Jaliapalong,Host Community,8.0,Female,18-59
+HST-04,Jaliapalong,Host Community,7.0,Male,18-59
+HST-04,Jaliapalong,Host Community,1.0,Female,60+
+HST-04,Jaliapalong,Host Community,1.0,Male,60+
+HST-05,Ratnapalong,Host Community,12.0,Female,0-4
+HST-05,Ratnapalong,Host Community,14.0,Male,0-4
+HST-05,Ratnapalong,Host Community,34.0,Female,5-17
+HST-05,Ratnapalong,Host Community,39.0,Male,5-17
+HST-05,Ratnapalong,Host Community,59.0,Female,18-59
+HST-05,Ratnapalong,Host Community,41.0,Male,18-59
+HST-05,Ratnapalong,Host Community,3.0,Female,60+
+HST-05,Ratnapalong,Host Community,1.0,Male,60+
+HST-06,Whykong,Host Community,15.0,Female,0-4
+HST-06,Whykong,Host Community,10.0,Male,0-4
+HST-06,Whykong,Host Community,32.0,Female,5-17
+HST-06,Whykong,Host Community,30.0,Male,5-17
+HST-06,Whykong,Host Community,64.0,Female,18-59
+HST-06,Whykong,Host Community,40.0,Male,18-59
+HST-06,Whykong,Host Community,3.0,Female,60+
+HST-06,Whykong,Host Community,6.0,Male,60+
+HST-07,Nhilla,Host Community,13.0,Female,0-4
+HST-07,Nhilla,Host Community,15.0,Male,0-4
+HST-07,Nhilla,Host Community,26.0,Female,5-17
+HST-07,Nhilla,Host Community,38.0,Male,5-17
+HST-07,Nhilla,Host Community,53.0,Female,18-59
+HST-07,Nhilla,Host Community,33.0,Male,18-59
+HST-07,Nhilla,Host Community,2.0,Female,60+
+HST-07,Nhilla,Host Community,3.0,Male,60+
+HST-08,Baharchhara,Host Community,3.0,Female,0-4
+HST-08,Baharchhara,Host Community,8.0,Male,0-4
+HST-08,Baharchhara,Host Community,8.0,Female,5-17
+HST-08,Baharchhara,Host Community,10.0,Male,5-17
+HST-08,Baharchhara,Host Community,13.0,Female,18-59
+HST-08,Baharchhara,Host Community,9.0,Male,18-59
+HST-08,Baharchhara,Host Community,0.0,Female,60+
+HST-08,Baharchhara,Host Community,1.0,Male,60+
+HST-09,Teknaf Sadar,Host Community,19.0,Female,0-4
+HST-09,Teknaf Sadar,Host Community,25.0,Male,0-4
+HST-09,Teknaf Sadar,Host Community,42.0,Female,5-17
+HST-09,Teknaf Sadar,Host Community,53.0,Male,5-17
+HST-09,Teknaf Sadar,Host Community,87.0,Female,18-59
+HST-09,Teknaf Sadar,Host Community,61.0,Male,18-59
+HST-09,Teknaf Sadar,Host Community,6.0,Female,60+
+HST-09,Teknaf Sadar,Host Community,6.0,Male,60+
+HST-10,Sabrang,Host Community,2.0,Female,0-4
+HST-10,Sabrang,Host Community,3.0,Male,0-4
+HST-10,Sabrang,Host Community,8.0,Female,5-17
+HST-10,Sabrang,Host Community,6.0,Male,5-17
+HST-10,Sabrang,Host Community,12.0,Female,18-59
+HST-10,Sabrang,Host Community,5.0,Male,18-59
+HST-10,Sabrang,Host Community,0.0,Female,60+
+HST-10,Sabrang,Host Community,0.0,Male,60+

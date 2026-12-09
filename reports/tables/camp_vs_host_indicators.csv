@@ -1,0 +1,13 @@
+indicator,Rohingya Camp,Host Community,n_camp,n_host,p_value
+FCS score (mean),35.5,40.1,778,365,<0.001
+FCS Poor (<=21),7%,5%,778,365,0.212
+FCS Poor or Borderline (<=35),52%,36%,778,365,<0.001
+"Income per capita, USD/month (median)",7.7,21.6,814,381,<0.001
+Households in income-generation (IGA),37%,44%,857,404,0.019
+"Market distance, km (median)",1.6,3.4,820,393,<0.001
+Households cultivating,16%,81%,857,404,<0.001
+"Cultivated area of cultivators, decimal (median)",0.7,24.9,138,326,<0.001
+"Vegetable yield, kg per decimal (median)",39.0,70.7,133,72,<0.001
+Household size (median),6.0,5.0,857,404,<0.001
+Female-headed households,18%,14%,857,404,0.059
+"GPS accuracy, m (median)",13.7,9.9,825,392,<0.001

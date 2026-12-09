@@ -1,0 +1,4 @@
+group,n,spearman_rho,p_value
+All households,1100,-0.112,0.00019017681862913612
+Rohingya Camp,745,-0.173,2.1720547885583614e-06
+Host Community,355,-0.408,1.1494250645643726e-15

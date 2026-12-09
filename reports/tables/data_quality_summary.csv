@@ -1,0 +1,12 @@
+check,visits_flagged,share_of_visits
+Invalid survey date,7,0.005
+Household size differs from age-sex sum,29,0.021
+Travel time inconsistent with distance,3,0.002
+Crop yield outlier,8,0.006
+FCS straight-lining,49,0.035
+Interview shorter than 10 min,90,0.065
+No usable GPS coordinates,42,0.03
+GPS far from recorded location,10,0.007
+Copy-pasted GPS,20,0.014
+GPS accuracy > 50 m,57,0.041
+Not usable for mapping (any GPS reason),129,0.093

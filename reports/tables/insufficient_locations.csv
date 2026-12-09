@@ -1,0 +1,11 @@
+location_id,location_name,population_type,upazila,access_level,registered_bnf_hh,target_sample_hh,households_monitored,coverage_ratio,coverage_status,gps_usable_share,fcs_n,estimate_ok,reason,additional_hh_needed,additional_hh_to_target
+CMP-09,Camp 17,Rohingya Camp,Ukhia,Difficult,800,64,0,0.0,Critical gap,0.0,0,False,No monitoring records at all,45,64
+HST-04,Jaliapalong,Host Community,Ukhia,Difficult,500,40,5,0.125,Critical gap,1.0,5,False,coverage 12% of target (5/40 HH); n=5 valid FCS (<30): no location-level estimate,23,35
+CMP-11,Camp 24 (Leda),Rohingya Camp,Teknaf,Difficult,1300,104,23,0.22115384615384615,Critical gap,0.9565217391304348,22,False,coverage 22% of target (23/104 HH); n=22 valid FCS (<30): no location-level estimate,50,81
+HST-10,Sabrang,Host Community,Teknaf,Difficult,420,34,8,0.23529411764705882,Critical gap,1.0,6,False,coverage 24% of target (8/34 HH); n=6 valid FCS (<30): no location-level estimate,16,26
+HST-08,Baharchhara,Host Community,Teknaf,Difficult,480,38,10,0.2631578947368421,Critical gap,0.9,9,False,coverage 26% of target (10/38 HH); n=9 valid FCS (<30): no location-level estimate,17,28
+CMP-10,Camp 20 Ext,Rohingya Camp,Ukhia,Difficult,600,48,16,0.3333333333333333,Critical gap,0.875,13,False,coverage 33% of target (16/48 HH); n=13 valid FCS (<30): no location-level estimate,18,32
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,Teknaf,Difficult,1600,128,63,0.4921875,Insufficient,0.8888888888888888,58,True,coverage 49% of target (63/128 HH),27,65
+CMP-08,Camp 15,Rohingya Camp,Ukhia,Moderate,1400,112,68,0.6071428571428571,Insufficient,0.8529411764705882,58,True,coverage 61% of target (68/112 HH),11,44
+CMP-05,Camp 6,Rohingya Camp,Ukhia,Moderate,870,70,46,0.6571428571428571,Insufficient,0.9347826086956522,42,True,coverage 66% of target (46/70 HH),3,24
+HST-06,Whykong,Host Community,Teknaf,Moderate,750,60,41,0.6833333333333333,Insufficient,0.9512195121951219,37,True,coverage 68% of target (41/60 HH),1,19

@@ -1,0 +1,29 @@
+id,step,issue,action,reason,rows_affected
+1,1 Duplicates,Exact duplicate submissions (form sent twice),"Dropped, kept first",Double counting inflates beneficiaries and coverage,10
+2,1 Duplicates,Repeated record_id with different content,Kept last,record_id must be unique,0
+3,2 Reference,location_id not in sampling frame,None found,location_id is the join key to targets and GIS,0
+4,2 Reference,population_type typed 8 different ways; location names with spaces/caps,Replaced with canonical values from location_reference via location_id,Reference table is authoritative; 0 records disagreed with it after text normalising,1387
+5,3 Dates,survey_date outside reporting window 2026-01-01 to 2026-12-01,"Set date to missing, kept the record (flag date_invalid)",Future/pre-programme dates are typing errors; household still counts for coverage,7
+6,3 Dates,Households visited more than once (panel visits),Added visit_number and is_latest_visit; household-level analysis uses the latest visit,Counting visits as households would overstate beneficiaries and pseudo-replicate FCS,126
+7,4 BNF / age-sex,Negative member counts,Set to missing,A count cannot be negative,2
+8,4 BNF / age-sex,Reported household size differs from sum of age-sex groups,Used the sum of the 8 age-sex cells; kept flag_hh_size_mismatch,Disaggregated cells are what donors audit; the total must equal them,29
+9,4 BNF / age-sex,Household with a missing age-sex cell,Kept for HH counts; excluded from age-sex tables,Cannot place all members in an age/sex group without guessing,14
+10,5 Income,Negative income,Set to missing,Impossible value,2
+11,5 Income,"Monthly income > 150,000 BDT (annual typed as monthly?)",Set to missing,Implausible for target households; true value unknown,2
+12,6 Market,Distance >= 100 'km' (metres typed in km field),Divided by 1000,Result is a plausible 0.4-4.5 km; unit slip is certain,4
+13,6 Market,Distance between 30 and 100 km,Set to missing,Not credible for a village/camp market trip; cannot be corrected,2
+14,6 Market,Travel time inconsistent with distance (implied speed <1 or >25 km/h),"Kept, flagged flag_travel_speed",Possible entry error in either field; verify with enumerator,3
+15,7 Cultivation,Area recorded in acres,Converted to decimal (1 acre = 100 decimal),One unit is needed for totals and yield,10
+16,7 Cultivation,Cultivated area > 250 decimal (2.5 acres),Set to missing,Not a smallholder plot; probably square metres or a typo,4
+17,7 Cultivation,Yield (kg/decimal) far from the typical yield of the same crop and population,"Kept, flagged flag_yield_outlier (modified z-score > 3.5); excluded from yield summaries",Could be a real bumper crop or an extra zero in production - needs field verification,8
+18,8 FCS,Food-group days outside 0-7,Set to missing,A 7-day recall cannot exceed 7 days,8
+19,8 FCS,FCS cannot be computed when any of the 9 food groups is missing,FCS left missing,A partial score would be biased low,28
+20,8 FCS,Straight-lining (same answer for all 9 food groups) or interview < 10 min,Flagged; excluded from FCS analysis (fcs_analysis_ok = False),Typical sign of unreliable enumeration; escalate to field supervisor,103
+21,9 GPS,Latitude and longitude swapped,Swapped back,Values only fit the district if swapped,6
+22,9 GPS,Negative longitude (Bangladesh is east),Sign corrected,Only the sign is wrong,4
+23,9 GPS,"Coordinates outside Cox's Bazar district (0,0 placeholder, dropped digit)",Set to missing - NOT imputed,We never invent a household location,8
+24,9 GPS,Missing coordinates,Left missing (record kept),Household still counts for coverage; it is excluded from point maps,42
+25,9 GPS,"gps_accuracy_m = 999 (device default, not a measurement)",Set to missing,Would be read as 'very poor accuracy' and distort statistics,6
+26,9 GPS,Point > 3 km from the centre of its recorded location,Flagged (flag_gps_far); excluded from maps,Household is probably recorded under the wrong location or the GPS is wrong,10
+27,9 GPS,"Same enumerator, identical coordinates for >= 3 households",Flagged (flag_gps_duplicate); excluded from maps,Typical copy-paste of one location; households were not visited where recorded,20
+28,9 GPS,Combined mapping rule,gps_usable = valid + near location + not duplicated + accuracy <= 50 m (or unknown),Only these points go to QGIS / Power BI point layers,1258

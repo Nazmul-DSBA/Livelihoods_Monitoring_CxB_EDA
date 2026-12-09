@@ -1,0 +1,23 @@
+location_id,location_name,population_type,upazila,access_level,centroid_lat,centroid_lon,registered_bnf_hh,target_sample_hh,households_monitored,coverage_ratio,coverage_status,gps_usable_share,fcs_n,estimate_ok,data_sufficiency,reason
+CMP-01,Camp 1E,Rohingya Camp,Ukhia,Easy,21.215,92.145,1250,100,100,1.0,Target met,0.85,91,True,Sufficient,meets coverage and GPS rules
+CMP-02,Camp 1W,Rohingya Camp,Ukhia,Easy,21.218,92.138,980,78,79,1.0128205128205128,Target met,0.9113924050632911,71,True,Sufficient,meets coverage and GPS rules
+CMP-03,Camp 2E,Rohingya Camp,Ukhia,Moderate,21.205,92.148,1100,88,65,0.7386363636363636,Adequate,0.9076923076923077,58,True,Sufficient,meets coverage and GPS rules
+CMP-04,Camp 4,Rohingya Camp,Ukhia,Easy,21.193,92.16,1500,120,145,1.2083333333333333,Target met,0.8689655172413793,132,True,Sufficient,meets coverage and GPS rules
+CMP-05,Camp 6,Rohingya Camp,Ukhia,Moderate,21.185,92.152,870,70,46,0.6571428571428571,Insufficient,0.9347826086956522,42,True,Insufficient,coverage 66% of target (46/70 HH)
+CMP-06,Camp 8W,Rohingya Camp,Ukhia,Easy,21.18,92.17,1700,136,175,1.286764705882353,Target met,0.9257142857142857,164,True,Sufficient,meets coverage and GPS rules
+CMP-07,Camp 12,Rohingya Camp,Ukhia,Moderate,21.165,92.16,1050,84,77,0.9166666666666666,Adequate,0.935064935064935,69,True,Sufficient,meets coverage and GPS rules
+CMP-08,Camp 15,Rohingya Camp,Ukhia,Moderate,21.15,92.155,1400,112,68,0.6071428571428571,Insufficient,0.8529411764705882,58,True,Insufficient,coverage 61% of target (68/112 HH)
+CMP-09,Camp 17,Rohingya Camp,Ukhia,Difficult,21.14,92.145,800,64,0,0.0,Critical gap,0.0,0,False,Insufficient,No monitoring records at all
+CMP-10,Camp 20 Ext,Rohingya Camp,Ukhia,Difficult,21.125,92.165,600,48,16,0.3333333333333333,Critical gap,0.875,13,False,Insufficient,coverage 33% of target (16/48 HH); n=13 valid FCS (<30): no location-level estimate
+CMP-11,Camp 24 (Leda),Rohingya Camp,Teknaf,Difficult,20.965,92.245,1300,104,23,0.22115384615384615,Critical gap,0.9565217391304348,22,False,Insufficient,coverage 22% of target (23/104 HH); n=22 valid FCS (<30): no location-level estimate
+CMP-12,Camp 26 (Nayapara),Rohingya Camp,Teknaf,Difficult,20.93,92.265,1600,128,63,0.4921875,Insufficient,0.8888888888888888,58,True,Insufficient,coverage 49% of target (63/128 HH)
+HST-01,Palongkhali,Host Community,Ukhia,Easy,21.2,92.11,900,72,92,1.2777777777777777,Target met,0.9130434782608695,85,True,Sufficient,meets coverage and GPS rules
+HST-02,Rajapalong,Host Community,Ukhia,Easy,21.15,92.135,700,56,58,1.0357142857142858,Target met,0.9310344827586207,49,True,Sufficient,meets coverage and GPS rules
+HST-03,Haldiapalong,Host Community,Ukhia,Moderate,21.165,92.18,650,52,48,0.9230769230769231,Adequate,0.9166666666666666,43,True,Sufficient,meets coverage and GPS rules
+HST-04,Jaliapalong,Host Community,Ukhia,Difficult,21.13,92.1,500,40,5,0.125,Critical gap,1.0,5,False,Insufficient,coverage 12% of target (5/40 HH); n=5 valid FCS (<30): no location-level estimate
+HST-05,Ratnapalong,Host Community,Ukhia,Moderate,21.17,92.09,600,48,41,0.8541666666666666,Adequate,0.9024390243902439,37,True,Sufficient,meets coverage and GPS rules
+HST-06,Whykong,Host Community,Teknaf,Moderate,20.96,92.24,750,60,41,0.6833333333333333,Insufficient,0.9512195121951219,37,True,Insufficient,coverage 68% of target (41/60 HH)
+HST-07,Nhilla,Host Community,Teknaf,Moderate,20.935,92.285,550,44,35,0.7954545454545454,Adequate,0.8571428571428571,34,True,Sufficient,meets coverage and GPS rules
+HST-08,Baharchhara,Host Community,Teknaf,Difficult,20.88,92.29,480,38,10,0.2631578947368421,Critical gap,0.9,9,False,Insufficient,coverage 26% of target (10/38 HH); n=9 valid FCS (<30): no location-level estimate
+HST-09,Teknaf Sadar,Host Community,Teknaf,Easy,20.86,92.3,850,68,66,0.9705882352941176,Adequate,0.9848484848484849,60,True,Sufficient,meets coverage and GPS rules
+HST-10,Sabrang,Host Community,Teknaf,Difficult,20.79,92.32,420,34,8,0.23529411764705882,Critical gap,1.0,6,False,Insufficient,coverage 24% of target (8/34 HH); n=6 valid FCS (<30): no location-level estimate
