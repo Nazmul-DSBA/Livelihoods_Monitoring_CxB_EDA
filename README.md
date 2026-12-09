@@ -38,26 +38,9 @@ The full auto-generated brief with recommendations is in [`reports/donor_eda_sum
 
 ## Repository Structure
 ```
-coxsbazar-livelihoods-monitoring-eda/
-├── README.md  LICENSE  Makefile  requirements.txt  .gitignore
-├── .github/workflows/ci.yml        # tests + full pipeline on every push
-├── src/
-│   ├── config.py                   # every threshold and rule in one place
-│   ├── generate_synthetic_data.py  # sampling frame + messy raw monitoring visits
-│   ├── clean.py                    # cleaning, QA flags, decision log
-│   ├── indicators.py               # FCS, BNF tables, coverage and status
-│   ├── analysis.py                 # the donor questions (stats + tables)
-│   ├── geo.py                      # haversine, GeoJSON/CSV export, Leaflet map
-│   ├── quality.py                  # data-quality and enumerator summaries
-│   ├── plots.py                    # all figures
-│   └── run_pipeline.py             # one command: raw -> clean -> analysis -> outputs
-├── notebooks/01_donor_reporting_eda.ipynb   # narrated analysis with outputs
-├── tests/test_core.py              # unit tests (FCS, thresholds, geo, OLS, cleaning)
-├── data/raw/                       # location_reference.csv, monitoring_records_raw.csv
-├── data/processed/                 # clean household-level file
-├── gis/                            # GeoJSON + CSV layers (EPSG:4326) for QGIS / Power BI
-├── reports/                        # figures/, tables/, maps/monitoring_map.html, decision_log.csv, donor brief
-└── docs/                           # methodology, data dictionary, QGIS guide, Power BI guide
+[Livelihoods-Monitoring-EDA-Flowchart](https://notebooklm.link.google/rrdi4mBp9lfh)/
+<img width="1901" height="1537" alt="EDA_Flowchart" src="https://github.com/user-attachments/assets/96e257aa-b03c-4d4e-a2ed-15eb66539b78" />
+
 ```
 
 
