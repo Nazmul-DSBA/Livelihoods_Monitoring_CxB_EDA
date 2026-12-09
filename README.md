@@ -36,7 +36,7 @@ The full auto-generated brief with recommendations is in [`reports/donor_eda_sum
 ![Locations with insufficient data](reports/figures/fig04_insufficient_locations.png)
 ![Market access and food security](reports/figures/fig06_market_access_vs_fcs.png)
 
-## Repository structure
+## Repository Structure
 ```
 coxsbazar-livelihoods-monitoring-eda/
 ├── README.md  LICENSE  Makefile  requirements.txt  .gitignore
@@ -60,20 +60,10 @@ coxsbazar-livelihoods-monitoring-eda/
 └── docs/                           # methodology, data dictionary, QGIS guide, Power BI guide
 ```
 
-## Quick start (macOS / Linux)
-```bash
-git clone <your-repo-url> && cd coxsbazar-livelihoods-monitoring-eda
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-python -m pytest -q                      # 21 tests
-python -m src.run_pipeline               # rebuilds figures, tables, GIS layers, brief
-jupyter notebook notebooks/01_donor_reporting_eda.ipynb
-```
-`python -m src.run_pipeline --regenerate` rebuilds the synthetic raw data first. `make setup | run | test` are shortcuts.
 
-## Method highlights
+## Method Highlights
 * **Sampling-frame join.** Coverage is computed from a reference table of registered households and monitoring targets, so locations with zero records are not silently dropped.
-* **Unit of analysis.** Unique household, latest visit, so re-visits do not inflate beneficiary counts.
+* **Unit of analysis.** Unique HH, latest visit, so re-visits do not inflate beneficiary counts.
 * **Decision log.** 28 documented cleaning decisions (`reports/decision_log.csv`): correct only when certain, otherwise flag; GPS, FCS, income and yield are never imputed.
 * **GPS QA.** Swapped/zero/out-of-district coordinates, device-default accuracy values, points far from their location and copy-pasted coordinates are detected; only `gps_usable` points reach the GIS layers.
 * **Statistics.** Spearman correlation, Mann-Whitney and chi-square tests, and nested OLS models to show confounding. Details in [`docs/methodology.md`](docs/methodology.md).
