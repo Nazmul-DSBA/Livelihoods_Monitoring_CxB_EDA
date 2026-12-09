@@ -37,11 +37,11 @@ The full auto-generated brief with recommendations is in [`reports/donor_eda_sum
 ![Market access and food security](reports/figures/fig06_market_access_vs_fcs.png)
 
 ## Repository Structure
-```
+
 [Livelihoods-Monitoring-EDA-Flowchart](https://notebooklm.link.google/rrdi4mBp9lfh)/
 <img width="1901" height="1537" alt="EDA_Flowchart" src="https://github.com/user-attachments/assets/96e257aa-b03c-4d4e-a2ed-15eb66539b78" />
 
-```
+
 
 
 ## Method Highlights
